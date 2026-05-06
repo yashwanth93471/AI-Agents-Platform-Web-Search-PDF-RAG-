@@ -1,0 +1,46 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Python build/cache
+__pycache__
+*.py[cod]
+*.egg-info
+.eggs
+build
+dist
+.venv
+venv
+env
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+
+# Local env / secrets (use --env-file or env_file in compose)
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode
+.idea
+*.swp
+.DS_Store
+
+# Project artefacts (mounted via volumes at runtime)
+uploads/*
+!uploads/.gitkeep
+data/*
+!data/.gitkeep
+logs
+*.log
+
+# Docs / dev only
+README.md
+docs/
+tests/
+*.md
+!Dockerfile
